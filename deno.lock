@@ -3,31 +3,29 @@
   "specifiers": {
     "jsr:@core/iterutil@0.9": "0.9.0",
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
-    "jsr:@cosense/std@~0.32.4": "0.32.4",
-    "jsr:@cosense/types@~0.11.10": "0.11.10",
-    "jsr:@cosense/types@~0.11.8": "0.11.10",
-    "jsr:@progfay/scrapbox-parser@^10.0.2": "10.1.1",
+    "jsr:@cosense/std@0.33": "0.33.0",
+    "jsr:@cosense/types@0.12": "0.12.0",
+    "jsr:@progfay/scrapbox-parser@^10.1.1": "10.1.1",
     "jsr:@std/assert@^1.0.19": "1.0.19",
-    "jsr:@std/async@^1.0.14": "1.5.1",
-    "jsr:@std/encoding@^1.0.10": "1.0.11",
+    "jsr:@std/async@^1.5.1": "1.5.1",
+    "jsr:@std/encoding@^1.0.11": "1.0.11",
     "jsr:@std/fs@^1.0.24": "1.0.24",
     "jsr:@std/html@^1.0.7": "1.0.7",
     "jsr:@std/http@^1.0.13": "1.1.4",
-    "jsr:@std/http@^1.0.20": "1.1.4",
+    "jsr:@std/http@^1.1.4": "1.1.4",
     "jsr:@std/internal@^1.0.12": "1.0.14",
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/json@^1.0.1": "1.1.0",
-    "jsr:@std/json@^1.0.2": "1.1.0",
+    "jsr:@std/json@^1.1.0": "1.1.0",
     "jsr:@std/path@^1.1.5": "1.1.6",
     "jsr:@std/path@^1.1.6": "1.1.6",
     "jsr:@std/streams@^1.1.0": "1.2.0",
-    "jsr:@std/testing@^1.0.15": "1.0.21",
     "jsr:@std/testing@^1.0.21": "1.0.21",
     "jsr:@std/testing@^1.0.9": "1.0.21",
     "jsr:@takker/gyazo@~0.4.1": "0.4.1",
     "jsr:@takker/md5@0.1": "0.1.0",
     "npm:option-t@53": "53.0.0",
-    "npm:socket.io-client@^4.8.1": "4.8.4",
+    "npm:option-t@^56.1.2": "56.1.2",
     "npm:socket.io-client@^4.8.4": "4.8.4"
   },
   "jsr": {
@@ -37,25 +35,25 @@
     "@core/unknownutil@4.3.0": {
       "integrity": "538a3687ffa81028e91d148818047df219663d0da671d906cecd165581ae55cc"
     },
-    "@cosense/std@0.32.4": {
-      "integrity": "75676cf04d46dc3cc12a5b4a09b7ff8dd747223310c505e3b71813c38738acf2",
+    "@cosense/std@0.33.0": {
+      "integrity": "897f725dd4930b6a1b5e0c8cb9a84ff887814ced1b27d3c9caf7d38e3786512c",
       "dependencies": [
         "jsr:@core/iterutil",
         "jsr:@core/unknownutil",
-        "jsr:@cosense/types@~0.11.8",
+        "jsr:@cosense/types",
         "jsr:@progfay/scrapbox-parser",
         "jsr:@std/async",
         "jsr:@std/encoding",
-        "jsr:@std/http@^1.0.20",
-        "jsr:@std/json@^1.0.2",
-        "jsr:@std/testing@^1.0.15",
+        "jsr:@std/http@^1.1.4",
+        "jsr:@std/json@^1.1.0",
+        "jsr:@std/testing@^1.0.21",
         "jsr:@takker/md5",
-        "npm:option-t",
-        "npm:socket.io-client@^4.8.1"
+        "npm:option-t@^56.1.2",
+        "npm:socket.io-client"
       ]
     },
-    "@cosense/types@0.11.10": {
-      "integrity": "c6d0d44ec79b85cf55534ecff5f922275b7b0367c3c2b148da0e2499d31bbef4"
+    "@cosense/types@0.12.0": {
+      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
     },
     "@progfay/scrapbox-parser@10.1.1": {
       "integrity": "3ce4a99e49213055bf351f3539bc2bb26ab4bfaa83c77d1d782a6d740cd779e4"
@@ -152,6 +150,9 @@
     "option-t@53.0.0": {
       "integrity": "sha512-qsyo1cFXfUN1MVnxTrpcy+V4tJYEBvEQmeiDkC6m5W/V2JiNfs4V/qXmDGZg4k9XRR1EWkv3jT8TXSZnhGPBLA=="
     },
+    "option-t@56.1.2": {
+      "integrity": "sha512-FEEXXhblMiDmQbXC/mBUT9VTHKt2V7nIWXEgPPsBP8bZXq4w3sejmWGPdZ+zoKL6GzQLRyYUeV6ZQ1zWH8GIUw=="
+    },
     "socket.io-client@4.8.4": {
       "integrity": "sha512-7wjKAvVXYOJsbmUgkWbnhPD4bFpkqrUR0++XOjpGFmqDqsqV1CI93VTraeExLxpjxEqrWgFoSRZu1ihjLWfkAA==",
       "dependencies": [
@@ -178,8 +179,8 @@
   "workspace": {
     "dependencies": [
       "jsr:@core/unknownutil@^4.3.0",
-      "jsr:@cosense/std@~0.32.4",
-      "jsr:@cosense/types@~0.11.10",
+      "jsr:@cosense/std@0.33",
+      "jsr:@cosense/types@0.12",
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/html@^1.0.7",
       "jsr:@std/testing@^1.0.21",
