@@ -3,9 +3,9 @@
   "specifiers": {
     "jsr:@core/iterutil@0.9": "0.9.0",
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
-    "jsr:@cosense/std@~0.32.2": "0.32.2",
-    "jsr:@cosense/types@~0.11.8": "0.11.9",
-    "jsr:@cosense/types@~0.11.9": "0.11.9",
+    "jsr:@cosense/std@~0.32.4": "0.32.4",
+    "jsr:@cosense/types@~0.11.10": "0.11.10",
+    "jsr:@cosense/types@~0.11.8": "0.11.10",
     "jsr:@progfay/scrapbox-parser@^10.0.2": "10.1.1",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/async@^1.0.14": "1.5.1",
@@ -37,8 +37,8 @@
     "@core/unknownutil@4.3.0": {
       "integrity": "538a3687ffa81028e91d148818047df219663d0da671d906cecd165581ae55cc"
     },
-    "@cosense/std@0.32.2": {
-      "integrity": "2084fa2a456fd1efc3eb16eb176448d0a2a1f3306ecd0aac2865bdab697cbdc2",
+    "@cosense/std@0.32.4": {
+      "integrity": "75676cf04d46dc3cc12a5b4a09b7ff8dd747223310c505e3b71813c38738acf2",
       "dependencies": [
         "jsr:@core/iterutil",
         "jsr:@core/unknownutil",
@@ -54,8 +54,8 @@
         "npm:socket.io-client@^4.8.1"
       ]
     },
-    "@cosense/types@0.11.9": {
-      "integrity": "a5f79ec641448266d5cc96abab44f7aa093d15154a228a41d9b64f2a17865b53"
+    "@cosense/types@0.11.10": {
+      "integrity": "c6d0d44ec79b85cf55534ecff5f922275b7b0367c3c2b148da0e2499d31bbef4"
     },
     "@progfay/scrapbox-parser@10.1.1": {
       "integrity": "3ce4a99e49213055bf351f3539bc2bb26ab4bfaa83c77d1d782a6d740cd779e4"
@@ -133,8 +133,8 @@
         "ms"
       ]
     },
-    "engine.io-client@6.6.7": {
-      "integrity": "sha512-GyAvmPA7gnRCpDQbYACAy79Lg4ewevrmaPzySZz0OVvgyZc3gEfLLqPTYk8wVBScjOEpM9ZO4KryyFpVItjGEA==",
+    "engine.io-client@6.6.9": {
+      "integrity": "sha512-SW56tqPLLcpG30Jgq0wWmVrV7RPNmREu7H4u0OAxU8XBcuZW8QAZdILWX/tJlX1QrfzhbSU5Zdk5QQEuwuTqOQ==",
       "dependencies": [
         "@socket.io/component-emitter",
         "debug",
@@ -161,25 +161,25 @@
         "socket.io-parser"
       ]
     },
-    "socket.io-parser@4.2.7": {
-      "integrity": "sha512-IH/iSeO9T6gz1KkFleGDWkG9N3dl4jXVYUtMhIqH10Md0ttMer8nUNWiP1DKuNrybD2xBrixLJdCC9J6ECoYkg==",
+    "socket.io-parser@4.2.8": {
+      "integrity": "sha512-MaEK2iu9n/P98lbHyfUbP5nOHpHjH263/awehFrMBuWGFtyc9p+UkdNDZ0/lk+YAJQQC10832Kn3KG2DXyGvwg==",
       "dependencies": [
         "@socket.io/component-emitter",
         "debug"
       ]
     },
-    "ws@8.21.3": {
-      "integrity": "sha512-201TZ/kPWxoPr/OKWjquZR1SWKXcvxdH+e1xrx89b3YbmzLMFCLfnaG1HFIgWzJOEWZ7MvpK++odZufgYR50Rw=="
+    "ws@8.23.4": {
+      "integrity": "sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw=="
     },
-    "xmlhttprequest-ssl@2.1.2": {
-      "integrity": "sha512-TEU+nJVUUnA4CYJFLvK5X9AOeH4KvDvhIfm0vV1GaQRtchnG0hgK5p8hw/xjv8cunWYCsiPCSDzObPyhEwq3KQ=="
+    "xmlhttprequest-ssl@2.1.3": {
+      "integrity": "sha512-M6UMVO8dVCAxBudZ02FsKGXXxp//bKBqockRsXq81w4jfpvJuODR/6ZusSFeKma+5ozKgH3zeUKWyytaAP9eAA=="
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@core/unknownutil@^4.3.0",
-      "jsr:@cosense/std@~0.32.2",
-      "jsr:@cosense/types@~0.11.9",
+      "jsr:@cosense/std@~0.32.4",
+      "jsr:@cosense/types@~0.11.10",
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/html@^1.0.7",
       "jsr:@std/testing@^1.0.21",
