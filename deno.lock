@@ -4,7 +4,8 @@
     "jsr:@core/iterutil@0.9": "0.9.0",
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
     "jsr:@cosense/std@0.33": "0.33.0",
-    "jsr:@cosense/types@0.12": "0.12.0",
+    "jsr:@cosense/types@0.12": "0.12.1",
+    "jsr:@cosense/types@~0.12.1": "0.12.1",
     "jsr:@progfay/scrapbox-parser@^10.1.1": "10.1.1",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/async@^1.5.1": "1.5.1",
@@ -40,7 +41,7 @@
       "dependencies": [
         "jsr:@core/iterutil",
         "jsr:@core/unknownutil",
-        "jsr:@cosense/types",
+        "jsr:@cosense/types@0.12",
         "jsr:@progfay/scrapbox-parser",
         "jsr:@std/async",
         "jsr:@std/encoding",
@@ -52,8 +53,8 @@
         "npm:socket.io-client"
       ]
     },
-    "@cosense/types@0.12.0": {
-      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
+    "@cosense/types@0.12.1": {
+      "integrity": "965d2e3b1a865ef4401a155b24bd147e42e31e578506c24a83c394297a2f01dc"
     },
     "@progfay/scrapbox-parser@10.1.1": {
       "integrity": "3ce4a99e49213055bf351f3539bc2bb26ab4bfaa83c77d1d782a6d740cd779e4"
@@ -180,7 +181,7 @@
     "dependencies": [
       "jsr:@core/unknownutil@^4.3.0",
       "jsr:@cosense/std@0.33",
-      "jsr:@cosense/types@0.12",
+      "jsr:@cosense/types@~0.12.1",
       "jsr:@std/assert@^1.0.19",
       "jsr:@std/html@^1.0.7",
       "jsr:@std/testing@^1.0.21",
